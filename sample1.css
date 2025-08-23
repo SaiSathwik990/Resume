@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  background: #1f2937;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav .brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav .nav-links a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.nav .nav-links a:hover {
+  color: #fbbf24;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(31,41,55,0.8), rgba(31,41,55,0.8)),
+              url('https://images.unsplash.com/photo-1498050108023-c5249f4df085') no-repeat center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero .accent {
+  color: #fbbf24;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin: 1rem 0;
+}
+
+.btn {
+  background: #fbbf24;
+  color: #1f2937;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #d97706;
+}
+
+.btn.ghost {
+  background: transparent;
+  color: #fbbf24;
+  border: 2px solid #fbbf24;
+}
+
+.btn.ghost:hover {
+  background: #fbbf24;
+  color: #1f2937;
+}
+
+/* Sections */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  margin: 2rem 0;
+}
+
+/* Skills */
+.skill {
+  margin-bottom: 1rem;
+}
+
+.bar {
+  background: #e5e7eb;
+  height: 10px;
+  border-radius: 5px;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: #fbbf24;
+  border-radius: 5px;
+}
+
+/* Fade Animation */
+.fade {
+  animation: fadeIn 1.2s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
